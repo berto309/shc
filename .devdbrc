@@ -1,0 +1,12 @@
+[
+    {
+        "name" : "MySQL",
+        "type" : "mysql",
+        "host" : "localhost",
+        "port" : "3306",
+        "username" : "root",
+        "password" : "",
+        "database" : "shc",
+        "path" : "C:\\laragon\\bin\\mysql\\mysql-8.0.30-winx64\\bin"
+    }
+]
