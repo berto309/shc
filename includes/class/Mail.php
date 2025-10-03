@@ -30,9 +30,9 @@ class Mail
         // Enable SMTP authentication
         $this->mailer->SMTPAuth = true;
         // SMTP username
-        $this->mailer->Username = "shc@electronicdiv.com";
+        $this->mailer->Username = "secret password";
         //   GKC2wUmMY33t
-        $this->mailer->Password = "vuOt).52H2]}";
+        $this->mailer->Password = "password";
         // Enable TLS encryption, `ssl` also accepted
         $this->mailer->SMTPSecure = 'ssl';
         // TCP port to connect to
